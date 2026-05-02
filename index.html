@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<!-- saved from url=(0047)file:///D:/program%20files/html/portfolio3.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Tanvi | Portfolio</title>
+
+<style>
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family: Arial;
+margin:0;
+background: linear-gradient(135deg,#eef2f7,#dce6f5);
+}
+
+/* NAVIGATION */
+nav{
+background:#2c3e50;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:1000;
+animation:slideDown 1s ease;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+position:relative;
+}
+
+nav a::after{
+content:"";
+position:absolute;
+width:0%;
+height:2px;
+bottom:-5px;
+left:0;
+background:#f1c40f;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:50px;
+animation:fadeIn 2s;
+}
+
+.profile-pic{
+width:150px;
+height:150px;
+border-radius:50%;
+margin:20px 0;
+object-fit:cover;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:float 3s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+}
+
+/* SECTION */
+.section{
+background:white;
+width:75%;
+margin:30px auto;
+padding:25px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+opacity:0;
+transform:translateY(40px);
+transition:all 0.8s ease;
+}
+
+.section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* SKILLS */
+.bar{
+background:#eee;
+border-radius:20px;
+overflow:hidden;
+margin-bottom:10px;
+}
+
+.bar div{
+height:20px;
+background:linear-gradient(90deg,#3498db,#6dd5fa);
+width:0;
+transition:2s;
+}
+
+/* PROJECT */
+.project{
+background:#f9f9f9;
+padding:15px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:scale(1.05);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* BUTTON */
+button{
+padding:10px 20px;
+border:none;
+background:linear-gradient(45deg,#3498db,#6dd5fa);
+color:white;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* FOOTER */
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+/* SCROLL BUTTON */
+#topBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#3498db;
+color:white;
+border:none;
+padding:10px;
+border-radius:50%;
+cursor:pointer;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%{box-shadow:0 0 0 0 rgba(52,152,219,0.7);} 
+70%{box-shadow:0 0 0 15px rgba(52,152,219,0);} 
+100%{box-shadow:0 0 0 0 rgba(52,152,219,0);} 
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+@keyframes slideDown{
+from{transform:translateY(-100%);} 
+to{transform:translateY(0);} 
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="file:///D:/program%20files/html/portfolio3.html#about">About</a>
+<a href="file:///D:/program%20files/html/portfolio3.html#skills">Skills</a>
+<a href="file:///D:/program%20files/html/portfolio3.html#projects">Projects</a>
+<a href="file:///D:/program%20files/html/portfolio3.html#contact">Contact</a>
+<a href="file:///D:/program%20files/html/portfolio3.html#connect%20with%20me">connect with me </a>
+</nav>
+
+<header>
+<h1>Tanvi Belhekar</h1>
+<img src="D:\Portfolio\portfolio.jpeg" class="profile-pic">
+<p><b>Aspiring Web Developer</b></p>
+</header>
+
+<div class="section show" id="about">
+<h2>About Me</h2>
+<p>I’m Tanvi Belhekar. <br>I’m currently a first-year engineering student with a strong interest in programming and web development.<br> I enjoy building clean and user-friendly websites, and I have been working with technologies like HTML, CSS, and Python.</p>
+</div>
+
+<div class="section" id="skills">
+<h2>My Skills</h2>
+<p>HTML</p>
+<div class="bar"><div style="width:85%"></div></div>
+<p>CSS</p>
+<div class="bar"><div style="width:75%"></div></div>
+<p>Python</p>
+<div class="bar"><div style="width:65%"></div></div>
+</div>
+
+<div class="section" id="projects">
+<h2>Projects</h2>
+<div class="project">
+<h3>"Rancho" – Chatbot</h3>
+<p>A simple chatbot designed to answer questions and interact with users.</p>
+
+</div>
+</div>
+
+<div class="section" id="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required=""><br>
+
+<input type="email" placeholder="Your Email" required=""><br>
+
+<textarea placeholder="Your Message"></textarea><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<br>
+
+<div class="social">
+<a href="file:///D:/program%20files/html/portfolio3.html#">🌐</a>
+<a href="file:///D:/program%20files/html/portfolio3.html#">💼</a>
+<a href="file:///D:/program%20files/html/portfolio3.html#">📧</a>
+</div>
+
+</div>
+<div class="section" id="Connect with me">
+<h2>Connect with me</h2>
+<p>
+</p><p>📧 Email -
+<a href="mailto:tanvibelhekar14@gmail.com">
+tanvibelhekar14@gmail.com
+</a></p>
+
+
+<p>💻 GitHub -
+<a href="https://github.com/tanvi14-tj" target="_blank">
+github.com/tanvi14-tj
+</a></p>
+<p></p>
+
+<p>💻 Linkedin -
+<a href="https://www.linkedin.com/feed/s" target="_blank">
+Linkedin.com/tanvi14-tj
+</a></p>
+<p></p>
+</div>
+<footer>
+<p>Tanvi Belhekar</p>
+</footer>
+
+<button onclick="window.scrollTo({top:0,behavior:&#39;smooth&#39;})" id="topBtn">↑</button>
+
+<script>
+
+// SCROLL ANIMATION
+const sections = document.querySelectorAll('.section');
+window.addEventListener('scroll', () => {
+sections.forEach(sec => {
+const top = sec.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+sec.classList.add('show');
+}
+});
+});
+
+// SKILL BAR ANIMATION
+window.addEventListener('load', () => {
+document.querySelectorAll('.bar div').forEach(bar => {
+let width = bar.getAttribute('style');
+bar.style.width = width;
+});
+});
+
+</script>
+
+
+
+</body></html>
